@@ -6,7 +6,6 @@ O objetivo é disponibilizar, de forma organizada e reprodutível, os arquivos t
 
 ## Estrutura da pasta
 
-```text
 pipeline/
 ├── README.md
 ├── V1/
@@ -43,7 +42,6 @@ pipeline/
 │   └── generate-analysis-html.ipynb
 └── reports/
     └── pipeline-technical-analysis.html
-```
 
 A presença dos arquivos pode variar entre as versões. Um artefato ausente em determinada versão não deve ser criado artificialmente apenas para uniformizar a estrutura.
 
@@ -81,7 +79,6 @@ A sanitização foi realizada de modo a preservar as estruturas necessárias par
 
 O arquivo `notebooks/pipeline-technical-analysis.ipynb` contém o processo reproduzível de análise:
 
-```text
 artefatos técnicos
         ↓
 upload dos artefatos
@@ -99,7 +96,6 @@ interpretação assistida por IA
 armazenamento dos resultados da versão
         ↓
 análise longitudinal V1–V4
-```
 
 Cada versão é analisada individualmente. Seus resultados são armazenados e posteriormente utilizados como entrada da comparação longitudinal.
 
@@ -108,10 +104,10 @@ Cada versão é analisada individualmente. Seus resultados são armazenados e po
 A análise utiliza três estados:
 
 | Símbolo | Significado |
-|---|---|
-| `✓` | Evidência identificada no artefato analisado |
-| `—` | Capacidade não identificada no artefato analisado |
-| `?` | Evidência indeterminada ou dependente de informação adicional |
+|---------|-------------|
+|   `✓`  | Evidência identificada no artefato analisado |
+|   `—`  | Capacidade não identificada no artefato analisado |
+|   `?`  | Evidência indeterminada ou dependente de informação adicional |
 
 A ausência de evidência nos artefatos analisados não deve ser automaticamente interpretada como inexistência da prática fora do escopo da análise.
 
@@ -146,7 +142,6 @@ A IA é utilizada para interpretar evidências, avaliar se sustentam a classific
 
 Após as análises individuais, os resultados são consolidados:
 
-```text
 V1 → análise → armazenamento
 V2 → análise → armazenamento
 V3 → análise → armazenamento
@@ -159,7 +154,6 @@ V4 → análise → armazenamento
        comparação V1–V4
                  ↓
  interpretação longitudinal
-```
 
 A análise longitudinal permite identificar práticas persistentes, capacidades introduzidas posteriormente, mudanças de configuração ou orquestração, lacunas persistentes e evolução da automação do pipeline.
 

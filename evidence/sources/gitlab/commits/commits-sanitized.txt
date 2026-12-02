@@ -1,0 +1,367 @@
+﻿a733ca322cb146eae174d92c27671ace8aae4e5b|2026-09-09T11:26:14-03:00|2026-09-09T11:26:14-03:00|Merge branch 'portal_rh_[DEV_01]' of [URL] into portal_rh_[DEV_01]
+53b29a0af41d66e6bdfe9c27fee9f320392e2115|2026-09-09T11:25:44-03:00|2026-09-09T11:25:44-03:00|fix: Update Audit.EntityFramework.Core and BootstrapBlazor.TableExport package versions
+fa7474729d18551b9db3758e42bd2f230c799072|2026-09-07T11:45:11Z|2026-09-07T11:45:11Z|Merge branch 'renovate/non-major' into 'main'
+ba73ed5fe01cf5b66112aa03319f5cdc2fbcd791|2026-09-07T11:44:53Z|2026-09-07T11:44:53Z|renovate(deps): Update non-major dependencies
+be42a5d67723ce92c2b2c088df20f75515276bea|2026-09-03T10:07:36-03:00|2026-09-03T10:07:36-03:00|fix: Update package references and enhance table column text wrapping in Consulta.razor
+4c71719ca75642d22be72ca5dfef7cc85b1a58f8|2026-09-02T17:18:22-03:00|2026-09-02T17:18:22-03:00|feat: Implement Plano de Trabalho consultation page and related services
+db8d9d86d31b8c44457bf5975ad95357db8d5eea|2026-09-02T11:40:43-03:00|2026-09-02T11:40:43-03:00|chore: add graphify knowledge graph files and ignore configs
+9d9078ba0a36b5e33ac19a531370c8d9d388e3c1|2026-09-02T11:38:29-03:00|2026-09-02T11:38:29-03:00|feat: add BMAD configs, .gitignores, and Claude skills
+4e797f7f94740ab1834075a2b45a0ee38daa884f|2026-08-31T11:34:50Z|2026-08-31T11:34:50Z|Merge branch 'renovate/non-major' into 'main'
+be7d98bab19f2a5538cabec60237259269a55215|2026-08-31T11:34:32Z|2026-08-31T11:34:32Z|renovate(deps): Update non-major dependencies
+8773b4ae9f65992ecfd28766208a1d2ddf6f4375|2026-08-19T17:46:26Z|2026-08-19T17:46:26Z|Merge branch 'renovate/non-major' into 'main'
+4658e9d30df7a2c651fcedfd6522d32f18ec3ce0|2026-08-19T17:46:09Z|2026-08-19T17:46:09Z|renovate(deps): Update non-major dependencies
+9d224fb0b6f09ccaf84b4ee62a8868ca91ae451e|2026-08-17T14:14:48Z|2026-08-17T14:14:48Z|Merge branch 'portalrh_[DEV_04]' into 'main'
+2fb5d772b5f5793698147512235352066324bf52|2026-08-17T11:10:00-03:00|2026-08-17T11:10:00-03:00|Módulo acadêmico e ajuste menu
+dd81cceb8b54160217c29c0b877f50603077d5b5|2026-08-14T15:51:52Z|2026-08-14T15:51:52Z|Merge branch 'renovate/non-major' into 'main'
+6b3fe05b1695a949fdbb5084658414e86555bc5b|2026-08-14T15:51:34Z|2026-08-14T15:51:34Z|renovate(deps): Update non-major dependencies
+62272f307a0544f17b0ab0bb50fbcf64bee6dd83|2026-08-07T15:41:18Z|2026-08-07T15:41:18Z|Merge branch 'renovate/non-major' into 'main'
+c8def642ee9658ad3f511886a30a74420603b287|2026-08-07T15:41:00Z|2026-08-07T15:41:00Z|renovate(deps): Update non-major dependencies
+d9f5da5cfc12ca3a8063b49fe14027cf5bc21393|2026-08-05T18:16:53Z|2026-08-05T18:16:53Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+9a2c0de885eeb0187881bfdc899f66ba92deb3f8|2026-08-05T14:52:51-03:00|2026-08-05T14:52:51-03:00|fix: Correct admin role check in MenuService to include Administrator role
+44bbdf09299bc78441193ec07c0f1cc9218f9618|2026-08-05T12:43:54Z|2026-08-05T12:43:54Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+d65607d6ee127b8dbb372999f466f86789c5ffc9|2026-08-05T09:42:54-03:00|2026-08-05T09:42:54-03:00|fix: Refine admin role check in MenuService to only include SirhGestor
+a5a81c0b871158c37ed5956d65bd3638736188de|2026-08-04T18:10:05Z|2026-08-04T18:10:05Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+815c47ba75f282541fe2f38bac65a2108aa5766c|2026-08-04T15:07:15-03:00|2026-08-04T15:07:15-03:00|feat: Enhance Contracheque functionality with new clear fields button and schema adjustments
+fc176b003c584b07363a9051a4014f996a8f6909|2026-08-03T19:04:02Z|2026-08-03T19:04:02Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+155eda01052668d0fa18ed3ab647603630380d0f|2026-08-03T16:02:30-03:00|2026-08-03T16:02:30-03:00|fix: Update BootstrapBlazor package versions and enable ContrachequePensao module for use
+3ea50733e43fe10718405406a2cbffc16af52bc0|2026-07-31T15:32:46Z|2026-07-31T15:32:46Z|Merge branch 'renovate/non-major' into 'main'
+d0313b88143bfeb627b7f549e13b76568c0cc329|2026-07-31T15:32:28Z|2026-07-31T15:32:28Z|renovate(deps): Update BootstrapBlazor to 10.9.0
+47824d8af0f6e714b6fcc0d8e1f618b255b669af|2026-07-31T09:40:04-03:00|2026-07-31T09:40:04-03:00|feat: Add logo embedding functionality for PDF generation in Contracheque
+3168918f32d630e5bcdc15288a09f8e7f748dd68|2026-07-30T10:07:37-03:00|2026-07-30T10:07:37-03:00|feat: Implement PDF generation for Cédula C with download functionality
+3615f6dcb890879fb553099fd4a4f66f2a36e316|2026-07-29T17:00:13-03:00|2026-07-29T17:00:13-03:00|feat: Add PDF generation functionality for Contracheque and update UI for Pensionista consultation
+8e580ff10c13efcca325fac03707110047d30d76|2026-07-29T16:05:02-03:00|2026-07-29T16:05:02-03:00|feat: Implement logic to apply September cut-off for financial data in FichaFinanceiraService
+e5f2ae7339979c4290fac24845cb9bb980d3b178|2026-07-28T14:43:27Z|2026-07-28T14:43:27Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+caa7e5c8463475771cc9e047a393fc02fe746460|2026-07-28T11:41:34-03:00|2026-07-28T11:41:34-03:00|feat: Add Pensionista and ItemContraChequePensao entities, service, and controller for pension pay stub functionality
+86fd32d3345a698fa45fbccbc8f8a4ab4a83f6dc|2026-07-27T08:40:38-03:00|2026-07-27T08:40:38-03:00|chore(deps): update Blazor-ApexCharts to version 7.0.0 and Sentry.AspNetCore to version 6.8.0
+c7428bee2111e5332fe94c5e4eeb1ec6ca89203d|2026-07-24T18:30:16Z|2026-07-24T18:30:16Z|Merge branch 'portalRH_[DEV_01]' into 'main'
+78d84d0fc748a20766713de0a12eaa8a7d610697|2026-07-24T15:26:50-03:00|2026-07-24T15:26:50-03:00|Implementacao Elogios e Punicoes
+87492b3a3fac279d67ede6bfff99456bb3c6d207|2026-07-24T15:21:53Z|2026-07-24T15:21:53Z|Merge branch 'renovate/non-major' into 'main'
+b73d6f7de9f553733343b2b5c102b652db5fe728|2026-07-24T15:21:36Z|2026-07-24T15:21:36Z|renovate(deps): Update non-major dependencies
+5d7beabbe5cf49bf463d6333151020d968fe0a7f|2026-07-17T15:11:58Z|2026-07-17T15:11:58Z|Merge branch 'renovate/non-major' into 'main'
+4fb038cef89b117da0a48a407db2babd434936a7|2026-07-17T15:11:41Z|2026-07-17T15:11:41Z|renovate(deps): Update non-major dependencies
+a6513e5e2b4e6eb73e277a7df32173b44b7ae1fc|2026-07-13T13:15:39Z|2026-07-13T13:15:39Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+506269316b3b4ac9d26c45b64980883c88b1858a|2026-07-13T10:12:07-03:00|2026-07-13T10:12:07-03:00|Ajuste Perfis
+8fb52a4c4340f878545de7bffb54aebd251ab8b3|2026-07-13T08:54:20-03:00|2026-07-13T08:54:20-03:00|Upgrade Boilerplate4Dev
+8cf1529b55f62820497417f4d961a24033acefc8|2026-07-10T15:38:43-03:00|2026-07-10T15:38:43-03:00|Implantacao de relatorio em Excel - Inicio Ajuste Perfis
+7aaf530e86296b7e8a798c574292e74450b10471|2026-07-09T16:58:28-03:00|2026-07-09T16:58:28-03:00|Botao excel consulta de ausencia.
+3b3216fd83aa3ead3b1dfd109f106d9009c1bb2c|2026-07-08T14:50:34-03:00|2026-07-08T14:50:34-03:00|Login
+2397d10bd8c5cd76c9c94296f80d6d386afd0d51|2026-07-08T17:11:28Z|2026-07-08T17:11:28Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+5389718ca8627fa281fa980134ff3f8ea39f497f|2026-07-08T13:56:25-03:00|2026-07-08T13:56:25-03:00|Issue 46 - Ajustes na FF da PG
+722c976b3674499bb5bc2b34b5c7b579dd0e05a9|2026-07-08T13:51:27Z|2026-07-08T13:51:27Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+2eab6af15b0950c40e311f6eb3487ac8b66d776b|2026-07-08T10:50:28-03:00|2026-07-08T10:50:28-03:00|Ajuste FF da Pos Graduacao
+28ed1b516362b9f530bfe2145c6d3e3e04a7d552|2026-07-06T12:58:16Z|2026-07-06T12:58:16Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+1c58c4a37c6023f7f8d2a0b6bec6d2f35f6b30ae|2026-07-06T09:57:05-03:00|2026-07-06T09:57:05-03:00|Ajuste consulta afastamento temporario
+a76a3a25c2374790943075ad79fef9e03d488c2c|2026-06-30T17:56:48Z|2026-06-30T17:56:48Z|Merge branch 'Portal_RH_[DEV_01]' into 'main'
+7a1fc5c159993cae25983d64d2bfbbb2cacab71e|2026-06-30T14:54:57-03:00|2026-06-30T14:54:57-03:00|Melhorias na geracao do relatorio da FF para PDF.
+d9379b5c6a97701eb59a259028ff09a60cff5c06|2026-06-29T19:21:39Z|2026-06-29T19:21:39Z|Merge branch 'renovate/non-major' into 'main'
+5655d1076faab45cd4af3d1b7a75f7000212760c|2026-06-29T19:21:21Z|2026-06-29T19:21:21Z|renovate(deps): Update BootstrapBlazor to 10.7.3
+8c3cc0ba47197ece6c9d740f926965511e755e6f|2026-06-22T19:14:10Z|2026-06-22T19:14:10Z|Merge branch 'renovate/non-major' into 'main'
+de8eb89307cfa7973631c49570a568e51eb63f48|2026-06-22T19:13:52Z|2026-06-22T19:13:52Z|renovate(deps): Update BootstrapBlazor to 10.7.2
+b567b2925afe5cade9a4dafa7297d6722744e38c|2026-06-15T19:07:37Z|2026-06-15T19:07:37Z|Merge branch 'renovate/non-major' into 'main'
+0dc22a4fe442bbddb155f7b522e1831c3b996080|2026-06-15T19:05:10Z|2026-06-15T19:05:10Z|renovate(deps): Update non-major dependencies
+09934b139310233553edaabf89174b47e5f8506a|2026-06-12T00:59:01Z|2026-06-12T00:59:01Z|Merge branch 'PortalRH_[DEV_01]_FF' into 'main'
+a17365a1a21990f971543e892b7e27b9c7f06c55|2026-06-11T14:05:23-03:00|2026-06-11T14:05:23-03:00|Ajuste Ficha Financeira para periodo 2005/2006
+d85b74cc46ea48f5b3aadfb6ad200cea785f1437|2026-06-10T18:36:06Z|2026-06-10T18:36:06Z|Merge branch 'portalRH_[DEV_01]_FF' into 'main'
+5d8caddb22ad12bdf4b6f45e3031d67e359b8808|2026-06-10T15:35:11-03:00|2026-06-10T15:35:11-03:00|Atualizacao Boilerplate
+b6da59c5a827f5435449e912ffd2fe14827f70b3|2026-06-10T09:25:00-03:00|2026-06-10T09:25:00-03:00|README
+331444b8311c2f936ee2451618b8cf3764e2d40f|2026-06-09T10:29:41-03:00|2026-06-09T10:29:41-03:00|Consulta FF anos anteriores a 2006
+e2c66c231dbe8f0ca195c712eec2c51b161f77a3|2026-06-08T18:53:32Z|2026-06-08T18:53:32Z|Merge branch 'renovate/non-major' into 'main'
+79a66ccaf5da2d68ada0f1877ab9737e5c2ec330|2026-06-08T18:52:26Z|2026-06-08T18:52:26Z|renovate(deps): Update non-major dependencies
+ac1b4ba27bc223e984942d9fd17e25166dce4bf7|2026-06-01T18:45:34Z|2026-06-01T18:45:34Z|Merge branch 'renovate/non-major' into 'main'
+7e0246416ecc8da4625a171a65f7570b32a458d6|2026-06-01T18:42:54Z|2026-06-01T18:42:54Z|renovate(deps): Update non-major dependencies
+8b285a51bf958f8e0e34b0ce4d49f733dd557702|2026-05-29T11:09:14-03:00|2026-05-29T11:09:14-03:00|Ajuste codigos FF da pos graduacao
+c66b4d6c7522c62d254c29359f34f50a6cf47ef1|2026-05-29T10:40:37-03:00|2026-05-29T10:40:37-03:00|Ajuste Grau de Instrucao - Cadastro Pos Graduacao
+2e72c15fec26451028bfc2fa2a311a33a7524a1f|2026-05-27T16:40:18-03:00|2026-05-27T16:40:18-03:00|Melhoria Nacionalidade e Estado Civil
+072a50bf168aa992ca5a5d14c622e586d1492ed4|2026-05-27T13:48:19Z|2026-05-27T13:48:19Z|Merge branch 'renovate/non-major' into 'main'
+3de832fa5fe9252e6b7bd2224746378477d84a3f|2026-05-27T13:47:01Z|2026-05-27T13:47:01Z|renovate(deps): Update non-major dependencies
+b006953f7c1a8487ce51af9ded4983497a3efabf|2026-05-25T10:15:43-03:00|2026-05-25T10:15:43-03:00|Boilerplate4Dev
+4a2af32385a7d7ba5cf129f75dba3d52dcd1ba2e|2026-05-25T13:04:29Z|2026-05-25T13:04:29Z|Merge branch 'portalRH_[DEV_01]_FF' into 'main'
+08efb869e4b2a9ec0104aadcb38d5b3865e68020|2026-05-22T14:55:30-03:00|2026-05-22T14:55:30-03:00|Ajuste final na FF da Pos-Graduacao
+a5c54750e9be00d4b638ec05a0a568ca467c3d32|2026-05-22T09:17:18-03:00|2026-05-22T09:17:18-03:00|Implementacao Ficha Financeira Pos Graduacao
+e2142492f2e4e6486912842faf0e60b8f4758a09|2026-05-20T13:39:56Z|2026-05-20T13:39:56Z|Merge branch 'renovate/non-major' into 'main'
+246341185d3455c62339790d6bc08ba3f9e0c54f|2026-05-20T13:05:15Z|2026-05-20T13:05:15Z|renovate(deps): Update BootstrapBlazor to 10.6.1
+e85e0d217592d8d604c34c8ef588d0aee035b33a|2026-05-18T20:03:57Z|2026-05-18T20:03:57Z|Merge branch 'portalRH_[DEV_01]_FF' into 'main'
+26b311521f4a50d65a91f4df2842863a8690018a|2026-05-18T20:02:56Z|2026-05-18T20:02:56Z|Merge branch 'main' into 'portalRH_[DEV_01]_FF'
+10b28935c3ba5b1b8ed2b65a2b8f2e727536036d|2026-05-18T14:15:24-03:00|2026-05-18T14:15:24-03:00|Merge branch 'portalRH_[DEV_01]_FF' of [URL] into portalRH_[DEV_01]_FF
+231917124f66097ca6e3ba1352a51bbed98ab25e|2026-05-18T14:11:42-03:00|2026-05-18T14:11:42-03:00|Update package references and improve SQL query for Ficha Financeira service (descricao proventos)
+9375717844dbcaa6e7e23b3f514442a489efd063|2026-05-18T00:16:13Z|2026-05-18T00:16:13Z|Merge branch 'renovate/non-major' into 'main'
+5fb267112bcc40834bfa0f83c3d84c536c25be7e|2026-05-15T19:22:27Z|2026-05-15T19:22:27Z|renovate(deps): Update non-major dependencies
+5ceaac7b2f042d0513084127c6ea33a8a1fa8de1|2026-05-15T17:31:49Z|2026-05-15T17:31:49Z|chore(ci): migra execucao do Renovate para a plataforma instituicao4Dev
+6ae2d0acd04a6d211f199c199b2cbc74caf4a5cb|2026-05-14T14:46:09-03:00|2026-05-14T14:46:09-03:00|Upgrade Outdated
+cbb4d14c5d0da625f8b2b6b33ccb263b0ab57864|2026-05-11T07:01:57Z|2026-05-11T07:01:57Z|Merge branch 'renovate/non-major' into 'main'
+2d34b2d55bb593a9d2c15e289a286db04bac0f50|2026-05-11T04:24:00Z|2026-05-11T04:24:00Z|renovate(deps): Update non-major dependencies
+b2253d7189acbfcd6ef55d20b90bb4cfb36d914f|2026-05-05T18:10:46Z|2026-05-05T18:10:46Z|Merge branch 'portalRH_[DEV_01]_FF' into 'main'
+6bad3960479f0e164f346409c57d1f09451bba7d|2026-05-05T15:09:42-03:00|2026-05-05T15:09:42-03:00|Ajuste consulta por grupo de matrícula
+419238bcd877f77d6dd667b6a4fc832db34fa80f|2026-05-04T17:15:20Z|2026-05-04T17:15:20Z|Merge branch 'portalRH_[DEV_01]_FF' into 'main'
+b66c62044eb298bec7ef1d0f6d0f3629fa6326b8|2026-05-04T14:11:42-03:00|2026-05-04T14:11:42-03:00|Export do HTML da ficha financeira para outra aba em PDF
+bc67659e30b8dd70bfb03ff2f3c18fd6f016dec1|2026-05-04T07:01:19Z|2026-05-04T07:01:19Z|Merge branch 'renovate/non-major' into 'main'
+a36faca4117917685fd9ebd8a8c30b144d68af18|2026-05-04T04:23:56Z|2026-05-04T04:23:56Z|renovate(deps): Update dependency BootstrapBlazor to 10.6.0
+38b8b06884b72d3c3c40909ec7e5132eba088e03|2026-04-30T15:25:07-03:00|2026-04-30T15:25:07-03:00|Update BootstrapBlazor package version and enhance Consulta component to highlight specific codes in red
+beeee64b18e4211a8c26f2f47f9ac03352eca0b3|2026-04-29T16:55:42-03:00|2026-04-29T16:55:42-03:00|Ajuste PDF
+72d232d83112302f2a51525f2d74f042fc15a10b|2026-04-29T16:28:25-03:00|2026-04-29T16:28:25-03:00|Refactor Consulta component for improved readability and maintainability
+15677a0d1b723714945cefcdf4f270b2aa71b23a|2026-04-28T15:38:35-03:00|2026-04-28T15:38:35-03:00|Alteracao link menu financeiro
+0c09389d716c3defcf807dc903178b881a824dad|2026-04-28T15:30:03-03:00|2026-04-28T15:30:03-03:00|Refactor Ficha Financeira components to use year-based filtering and enhance data retrieval logic
+c9cb30fb5805d2704b389da59e2bc0b482e8bd34|2026-04-28T09:05:40-03:00|2026-04-28T09:05:40-03:00|Version 1 - Fichafinanceira
+087e18ca688cc69f462534c1c51c64b2ee3c06df|2026-04-24T17:08:05Z|2026-04-24T17:08:05Z|chore(deps): update BootstrapBlazor and other dependencies to latest versions
+a41df153990172d8e61b633047a8638ca8609251|2026-04-24T12:41:12Z|2026-04-24T12:41:12Z|Merge branch 'renovate/non-major' into 'main'
+b5af3a4848da026bee5e94133db216017d8f6698|2026-04-20T04:24:04Z|2026-04-20T04:24:04Z|renovate(deps): Update non-major dependencies
+7ebfcb6f203c2e116e909eab040019a3a609df92|2026-04-17T16:11:38-03:00|2026-04-17T16:11:38-03:00|Add Dados Cadastrais page with search functionality and validation
+c5b62fa4245674354477968397a70a4a2a767c72|2026-04-17T17:22:40Z|2026-04-17T17:22:40Z|Merge branch 'software_factory' into 'main'
+ffcb09295b63f69b314c0a785ec1bbfec2ade3c2|2026-04-17T14:21:48-03:00|2026-04-17T14:21:48-03:00|Merge branches 'software_factory' and 'main' of [URL] into software_factory
+7ff82f5cfcc72e0d3d71eb2ec50998484184f505|2026-04-17T14:18:14-03:00|2026-04-17T14:18:14-03:00|Merged PR 35568: Refatoração para exibir multiplas pós-graduações
+3eea00d62a8ba12fb14984a466908c745fd16e4e|2026-04-17T13:58:17-03:00|2026-04-17T13:58:17-03:00|refatoração para exibir multiplas pós-graduações
+13ab246e7bc96366468c5a02c7f849afc72a4289|2026-04-16T14:28:51-03:00|2026-04-16T14:28:51-03:00|Merge branch 'portalrh_[DEV_01]' of [URL] into portalrh_[DEV_01]
+4101706436e0b7ae76eebf66275dec2e3b2b420b|2026-04-15T17:13:42-03:00|2026-04-15T17:13:42-03:00|Ajuste estilo
+fb629bfc5851ee3b50a778fbca6dbee2c1d4f2d7|2026-04-15T16:06:05-03:00|2026-04-15T16:06:05-03:00|Teste de validacao campos Nome e Matricula padrao fabrica
+6d5a2a4db9756100b0388820ccbafa86d387ddfb|2026-04-14T18:11:40Z|2026-04-14T18:11:40Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+d6e326845234b7e479e1cc9fcb3ab56f8d388a4e|2026-04-14T15:09:52-03:00|2026-04-14T15:09:52-03:00|Ajuste layout consultas por nome
+64d5cfc82764a12128b7ca81b104da0a49890189|2026-04-14T14:40:08Z|2026-04-14T14:40:08Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+c6f32596690a191ffdab44b5b5b2bd57a21269f8|2026-04-14T11:39:03-03:00|2026-04-14T11:39:03-03:00|Alteracao Layout Consulta Afastamento Temporario
+6133911f64f6454a89d6fa9908535646dd7b9856|2026-04-14T11:29:04-03:00|2026-04-14T11:29:04-03:00|Merge branch 'main' of [URL]
+b134035b23ce8df6836ef62f8cebc5e0900ca5a2|2026-04-14T11:28:23-03:00|2026-04-14T11:28:23-03:00|Add Consulta page and CessaoService implementation for employee cession history
+f4c3b570d7e2697784a1bcc478a549f16394dcdb|2026-04-13T07:02:11Z|2026-04-13T07:02:11Z|Merge branch 'renovate/non-major' into 'main'
+e6ddca1f73e817f45e17e1a9bffe1072303fe22b|2026-04-13T04:23:37Z|2026-04-13T04:23:37Z|renovate(deps): Update dependency Sentry.AspNetCore to 6.3.1
+f9b5c70cb8681532f198882043bb9677f65e62a4|2026-04-09T20:30:48Z|2026-04-09T20:30:48Z|Merge branch 'software_factory' into 'main'
+e25410a17fe4aa1497bf65e2ddd4d17345e19cf0|2026-04-09T17:28:44-03:00|2026-04-09T17:28:44-03:00|Merged PR 35216: Ajustes apresentação
+de3f5a689861e76687500eb9bbd0144ec691cdda|2026-04-09T17:24:15-03:00|2026-04-09T17:24:15-03:00|Ajustes exibição itens vazios
+14c95fd64b89c9b5559824bc59278b41e0dc37e2|2026-04-09T16:28:05-03:00|2026-04-09T16:28:05-03:00|Ajustes barra pesquisa
+55996d5ec2d169f058fb5e36ce77f8943c3a51d0|2026-04-09T13:02:05-03:00|2026-04-09T13:02:05-03:00|ajustes css barra de busca
+269169e2284118b59fd3f3589d64245d1bc49f41|2026-04-09T11:20:38Z|2026-04-09T11:20:38Z|Merge branch 'software_factory' into 'main'
+7e9ec759c1bf244cf5789793362f8a3d7cadaa1d|2026-04-09T08:17:25-03:00|2026-04-09T08:17:25-03:00|Merged PR 35164: Ajustes consultas e css
+4c61dd8fece5d394a60ba8766d396c4ee3826df3|2026-04-09T01:10:54-03:00|2026-04-09T01:10:54-03:00|ajuste cor css e espaços em branco
+89b45f63bc600bf478789be6496992d2175f535e|2026-04-08T16:34:12-03:00|2026-04-08T16:34:12-03:00|Mapeado a propriedade Auxílio Mensal e comentado uso de data em consultas
+f55fd9b36e1981de382f4aa243675faa6f578d55|2026-04-08T16:33:26-03:00|2026-04-08T16:33:26-03:00|Ajuste barra e botões de busca
+844559e9b6ac6e7c6fe93d2ab2f24ab0d479cbb2|2026-04-08T14:22:34-03:00|2026-04-08T14:22:34-03:00|Adicionado Distinct para retorno de dados
+4395d5cb09df0ebaa98c881baaab5904b4f35a23|2026-04-08T14:22:13-03:00|2026-04-08T14:22:13-03:00|alterado os campos vazios de "-" para string.Empty
+c74def27c971644274f495e116de7fe32553db4f|2026-04-07T19:24:11Z|2026-04-07T19:24:11Z|Merge branch 'software_factory' into 'main'
+047594bb1bc4f8388ab205f0083a754018a091ba|2026-04-07T16:22:04-03:00|2026-04-07T16:22:04-03:00|Merged PR 35087: Ajustes campos de consultas
+921a103e1bd6af0c9622228004cd29db2b2366e9|2026-04-07T16:09:51-03:00|2026-04-07T16:09:51-03:00|Update launchSettings.json
+cc546ee1e229d55bb0a557056a8f30b800a7a4c2|2026-04-07T15:54:29-03:00|2026-04-07T15:54:29-03:00|mapeado campo "Data de Entrega da Documentação Completa no SGP/DGP"
+a05a224d3f101983f1e82db058c611ece2ad07d0|2026-04-07T15:43:19-03:00|2026-04-07T15:43:19-03:00|remoção campo OBS de Dados de Bolsa
+41e678ecc95b73d3aeef7d5fffef528ea2cd51f2|2026-04-07T15:39:08Z|2026-04-07T15:39:08Z|Merge branch 'software_factory' into 'main'
+64b6ccf1fbf7de79bd36ab9414ff6b3de365e4a9|2026-04-07T12:31:11-03:00|2026-04-07T12:31:11-03:00|Merged PR 35077: consulta dados us_01
+011dd5e97f1e547392550275b7a0d49ff038a540|2026-04-06T16:38:38-03:00|2026-04-06T16:38:38-03:00|Merge branch 'software_factory' into US_01_Consulta_dados
+812a4ee05420f14ed508619f1f8a53867b863ff3|2026-04-06T15:34:15-03:00|2026-04-06T15:34:15-03:00|Update Consulta.razor
+484045f3c38b621ea32dce99e4832c75b8e968d0|2026-04-06T15:33:53-03:00|2026-04-06T15:33:53-03:00|Ajuste alinhamento campos e busca campos
+980ff77244e7a8c6e3c8aa770ada33b61f5d6ea0|2026-04-06T14:56:47-03:00|2026-04-06T14:56:47-03:00|Ajustes Empregado Selecionado
+4dda709edf28b8646cbbd210241963f7f2e6bdef|2026-04-06T14:42:34-03:00|2026-04-06T14:42:34-03:00|Ajustes Tipo de Liberação
+c9a2a34251b5797d5fb87a53fb757997af3e55a4|2026-04-06T14:25:47-03:00|2026-04-06T14:25:47-03:00|Ajustes Permanência no Brasil
+f124bc4cc0ab862ddfb7919020de2ca57416e1fb|2026-04-06T13:05:40-03:00|2026-04-06T13:05:40-03:00|Ajustes busca de relatórios e tese
+e8e0c304ca01821e3f5b5d063a1e791de5b9b3de|2026-04-06T10:30:21-03:00|2026-04-06T10:30:21-03:00|fix: 179511 - ajustes nomenclaturas
+5e0d41a9da1b60c9eabd8ff5520957be579e2235|2026-04-06T09:54:22-03:00|2026-04-06T09:54:22-03:00|fix: 179548 - Juntado campos
+3b154b3646fbaf85968ce01b04589f9b964d1cc8|2026-04-06T09:50:19-03:00|2026-04-06T09:50:19-03:00|fix: 179579 - correção nomenclatura
+f7f4a86bcc1a67b8a9f3c22ea3ad2f92ec7a816d|2026-04-06T09:48:35-03:00|2026-04-06T09:48:35-03:00|fix: 179577 - Juntando campos
+55dc3a8d62b0668a622dc2de5db4a41d4cdfa924|2026-04-06T09:45:31-03:00|2026-04-06T09:45:31-03:00|fix: 179576 - correção nomenclatura
+3a2079a0993964b668353717645644fa87e8984d|2026-04-06T09:43:04-03:00|2026-04-06T09:43:04-03:00|fix: 179574 - Junção de campos
+9b94832c6e2d7d4dad7abf0f836d5b652abc439e|2026-04-06T09:37:02-03:00|2026-04-06T09:37:02-03:00|fix: 179573 - Correção nomenclatura
+1777a8534df58fee238cbb60ac6ee173944dc1b2|2026-04-06T09:32:22-03:00|2026-04-06T09:32:22-03:00|fix: 179583 - remoção campo Sublotação Atual
+9bd18a500c8934e05c9d82b580073594ea648584|2026-04-06T07:01:07Z|2026-04-06T07:01:07Z|Merge branch 'renovate/non-major' into 'main'
+526ab31668755f424e39b598677243f655e117fe|2026-04-06T04:23:39Z|2026-04-06T04:23:39Z|renovate(deps): Update dependency BootstrapBlazor to 10.5.0
+fc0f59f0acf892060b79c4bf4923811a260a3274|2026-04-02T17:45:16-03:00|2026-04-02T17:45:16-03:00|Adição tabela de Relatórios Acadêmico
+1aff0906d4d878672026e6baaa87505b44b76944|2026-04-02T18:44:08Z|2026-04-02T18:44:08Z|Merge branch 'software_factory' into 'main'
+1b13bde490f4b1a46a76e4d66514381cf68d476f|2026-04-02T15:42:35-03:00|2026-04-02T15:42:35-03:00|software_factory_US01_FIX_PERMISSION
+5a5ac36f3560617ae231f7ebed1bfd802f50d3ec|2026-04-01T19:20:52Z|2026-04-01T19:20:52Z|Merge branch 'software_factory' into 'main'
+0687b42ebf3a7d1ffd6232bf5251f353bb4a0a36|2026-04-01T16:19:33-03:00|2026-04-01T16:19:33-03:00|software_factory_US01_FIX
+fd40b0348b0a115c94ca35d525f3ba9afec8eebd|2026-04-01T18:31:05Z|2026-04-01T18:31:05Z|Merge branch 'software_factory' into 'main'
+7b769d553f034f1f701be3927483296f34decd7b|2026-04-01T15:30:26-03:00|2026-04-01T15:30:26-03:00|software_factory_US01
+8271985b139dc652a954f6eaf67bc23a9ca45cdc|2026-04-01T15:11:31-03:00|2026-04-01T15:11:31-03:00|software_factory_US01
+397ec49e4341827c982f5585f4225aa1645e7bcc|2026-04-01T16:50:51Z|2026-04-01T16:50:51Z|Merge branch 'software_factory' into 'main'
+4206bfff89ff31ca40aad2bcce4b798f3f5836da|2026-04-01T13:42:09-03:00|2026-04-01T13:42:09-03:00|software_factory_US01
+fa752f730019caa0ca58ce70e4c2138a66e7bcf2|2026-04-01T13:36:39-03:00|2026-04-01T13:36:39-03:00|Merge branch 'main' of [URL]
+a7371cc9b574084bd59e0590154b6b3e3dc5f182|2026-04-01T13:28:50-03:00|2026-04-01T13:28:50-03:00|update gitignore
+08e658c6f6245b476816e83f98e6e26d9d9e8db4|2026-04-01T12:37:47-03:00|2026-04-01T12:37:47-03:00|comentando tables em desenvolvimento
+843b6082f0b3168e487534542e62d26d30cc89ec|2026-04-01T11:51:41-03:00|2026-04-01T11:51:41-03:00|Ajustes nos campos nulls
+235619125831b67d537d924f7cfe01bf7075b735|2026-04-01T11:25:42-03:00|2026-04-01T11:25:42-03:00|Atualizacao Boilerplate
+a7e26275d979da3419ac37c97e12048af5eeecc3|2026-04-01T11:16:33-03:00|2026-04-01T11:16:33-03:00|Ajutes querys de buscas no banco
+66a4457704cd901c01582cbdfa519be2ef7a4837|2026-03-31T15:02:47-03:00|2026-03-31T15:02:47-03:00|Ajustes nomenclaturas e botão "Consultar"
+4d4e31cc2b8f960e76d18c80dfea1724bcb732a7|2026-03-31T11:47:41-03:00|2026-03-31T11:47:41-03:00|Ajuste Historico Func Gratificada e Dados Cadastr ais
+63bd93402d9b2acaf2b1d34b560be6d65c837745|2026-03-31T14:17:11Z|2026-03-31T14:17:11Z|Upload New File
+663f5608b183e27d66c1b1b9ddd5b4b7c463050c|2026-03-31T14:16:43Z|2026-03-31T14:16:43Z|Upload New File
+14a882d66cec2d708b99aecbcabc5daddbeac9f3|2026-03-31T12:42:42Z|2026-03-31T12:42:42Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+24ea069f7c1a85205f6961052a76dcff7fefc4de|2026-03-30T16:20:22-03:00|2026-03-30T16:20:22-03:00|Ajuste ordenaçao Nome
+8540dbecd190e5a44941000b423d297e117bd27e|2026-03-30T18:17:08Z|2026-03-30T18:17:08Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+c4b1b413bba941b332ad43467f9de6d55f42fda8|2026-03-30T15:08:09-03:00|2026-03-30T15:08:09-03:00|Ajuste nas telas de consulta para verificação das regras de validação em tempo de digitacao.
+e48b3de8426069855cc4e4d7a007819aa68e58fe|2026-03-30T09:34:20-03:00|2026-03-30T09:34:20-03:00|software_factory_US_01
+f645ed9e46c7097e9a468d6dd867ec3a97319e37|2026-03-27T18:01:09Z|2026-03-27T18:01:09Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+6e17289dbdd1c83af9923846c2314957ba8f06c2|2026-03-27T15:00:04-03:00|2026-03-27T15:00:04-03:00|ajuste query async
+fc9fb6b782fc8bea5eea4fcf267ceb25cfe4c241|2026-03-27T12:30:37Z|2026-03-27T12:30:37Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+82e7c115877bdb4311c24b8651b0540d1143c71f|2026-03-27T09:27:57-03:00|2026-03-27T09:27:57-03:00|Ajuste Menu
+d688db362b935e8984284f7d0dbfb885d9ec650c|2026-03-25T15:54:11-03:00|2026-03-25T15:54:11-03:00|Menu versao 1
+3d500b4cf3b9d7dee3cfe946e452b2e5651ad0fc|2026-03-25T18:17:19Z|2026-03-25T18:17:19Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+afefbb6165b593ff817f59d0034114dd6c0c2532|2026-03-25T15:13:36-03:00|2026-03-25T15:13:36-03:00|Teste Git
+7cf86fea388340b8628c92cfe46edeac48aa3bcb|2026-03-25T15:00:07-03:00|2026-03-25T15:00:07-03:00|teste git
+372cd107774120cd7bd64be627f432c1fb70ce44|2026-03-25T17:08:35Z|2026-03-25T17:08:35Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+2bc54f64575ec92d12e6762f1d7de243aa09b1ae|2026-03-25T14:05:55-03:00|2026-03-25T14:05:55-03:00|Ajustes verificação campo matrícula
+0afc1c8c20743f0b4408b6dbf25e4e2e47480238|2026-03-25T10:19:54-03:00|2026-03-25T10:19:54-03:00|Terceira etapa ajustes consulta.
+8022fba794557b398de97b602b3aa82c3f057868|2026-03-25T10:09:06-03:00|2026-03-25T10:09:06-03:00|Segunda Etapa ajustes consulta
+5044c88771ba3d227d398225d0b28c4579ea0732|2026-03-24T18:49:15Z|2026-03-24T18:49:15Z|Merge branch 'portalrh_[DEV_02]' into 'main'
+794bef7b13c0f17cd2e7b6efd2deaaf3152d391a|2026-03-24T15:45:44-03:00|2026-03-24T15:45:44-03:00|Ajuste tela sub lotação
+364c8b9c3cd3794ac93635df1f0153f4e61740b8|2026-03-24T17:36:19Z|2026-03-24T17:36:19Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+c7d9c70fba3203b3e9a41d60aad931717de36734|2026-03-24T14:28:49-03:00|2026-03-24T14:28:49-03:00|Merge branch 'portalrh_[DEV_01]' of [URL] into portalrh_[DEV_01]
+fed9a334f5465c147510bc2125cf81a658940a20|2026-03-24T13:53:22-03:00|2026-03-24T14:28:00-03:00|Ajustes para o teste de homologacao
+e976dca723b7971a16a770153f1319326a8aa92d|2026-03-23T17:05:35-03:00|2026-03-24T14:28:00-03:00|Refactor validation logic and error messages in Consulta components for improved clarity and consistency
+0bb648c956dea0b92877e07c68e48a64cb9908bc|2026-03-23T16:33:32-03:00|2026-03-24T14:28:00-03:00|Refactor input fields and validation logic across multiple components
+99cc02a956087a1fcfcb53be6e57bdbbb7767915|2026-03-20T17:00:30-03:00|2026-03-24T14:28:00-03:00|Update Consulta component logic and improve localization strings
+7203ee00deea6b620a57e48be01679992948efd0|2026-03-19T09:22:13-03:00|2026-03-24T14:08:15-03:00|Disable refresh button on multiple Consulta pages
+2500a27e6aff0c1d5941e9f3ba1cdb55647b5184|2026-03-24T13:53:22-03:00|2026-03-24T13:53:22-03:00|Ajustes para o teste de homologacao
+07fb2ff62108387d283a70d15c2ddd11f3d2621f|2026-03-24T13:20:04Z|2026-03-24T13:20:04Z|Merge branch 'Merge_Boilerplate_[DEV_05]' into 'main'
+be43dc0add3a8769dc887a657e4a6774fab9978c|2026-03-24T10:18:45-03:00|2026-03-24T10:18:45-03:00|feat: refactor authentication state provider and enhance identity bootstrap process
+03cd4d94dfadef4b42150df05539597769d4dbf5|2026-03-23T17:05:35-03:00|2026-03-23T17:05:35-03:00|Refactor validation logic and error messages in Consulta components for improved clarity and consistency
+df9c7153b7e3d8e2442bd04377c60a7673196624|2026-03-23T16:33:32-03:00|2026-03-23T16:33:32-03:00|Refactor input fields and validation logic across multiple components
+d9a58cba49fa70f610c846460d7fc4f2f60270bb|2026-03-23T07:01:40Z|2026-03-23T07:01:40Z|Merge branch 'renovate/non-major' into 'main'
+f653221e3d0819f52855ac7e43566f6c43ffa3d2|2026-03-23T04:23:36Z|2026-03-23T04:23:36Z|renovate(deps): Update dependency BootstrapBlazor to 10.4.2
+1f1af12343c5a7a131a72c47de99755f9503b42d|2026-03-20T17:00:30-03:00|2026-03-20T17:00:30-03:00|Update Consulta component logic and improve localization strings
+6f2361279fd68922025e2a5cd6765090aae2f96a|2026-03-19T09:22:13-03:00|2026-03-19T09:22:13-03:00|Disable refresh button on multiple Consulta pages
+c7f66b071afe3127e0f3853239eacd702e6dc154|2026-03-18T17:53:20Z|2026-03-18T17:53:20Z|Merge branch 'renovate/nuget-automapper-vulnerability' into 'main'
+cd336e6c6cefb8525cc048efc49fd7287d7d104a|2026-03-18T17:48:17Z|2026-03-18T17:48:17Z|Merge branch 'renovate/non-major' into 'main'
+d9ee297b6b2c93a1690f02ecf343e087a0906aed|2026-03-18T16:13:31Z|2026-03-18T16:13:31Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+52e489c0d1adc8e0c162606d2dc84c5fbf816676|2026-03-18T13:11:47-03:00|2026-03-18T13:11:47-03:00|Add [DEV_01] as a maintainer and update menu item for "Certidão de Tempo de Serviço" in MenuService
+c9af105b9d30b39703368ba442518467998fca4f|2026-03-18T11:50:58Z|2026-03-18T11:50:58Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+2354b187ad466ad5c6cca840a81f9adbb4fc8e26|2026-03-18T08:48:39-03:00|2026-03-18T08:48:39-03:00|Refactor layout of AFASTAMENTO and FGTS sections in Consulta component for improved responsiveness
+12315a8985777f0f003e4e5d4d57507170d17385|2026-03-17T14:17:00-03:00|2026-03-17T14:17:00-03:00|Add form validation logic and disable submit button in Consulta component
+be1efc8d3db1368172d494e5c370b692a2626069|2026-03-17T11:21:28-03:00|2026-03-17T11:21:28-03:00|Update validation attributes and improve data filtering logic in Consulta components
+5e7bc8db03c889cfa5bb5878ee387c7198b8cb47|2026-03-16T04:24:04Z|2026-03-16T04:24:04Z|renovate(deps): Update non-major dependencies
+78539e67debd66b6066d9da58a1fd63db95b9dd2|2026-03-16T04:24:02Z|2026-03-16T04:24:02Z|renovate(deps): Update dependency AutoMapper to 16.1.1 [SECURITY]
+61747189b6db3aa17d8c7a378b32d80088959e12|2026-03-11T16:49:19-03:00|2026-03-11T16:49:19-03:00|Update Dapper package version to 2.1.72
+d5b70c5a42bc3aa5c470889c5adb4eaabe422ee5|2026-03-11T18:21:26Z|2026-03-11T18:21:26Z|Merge branch 'portalRH_[DEV_02]' into 'main'
+36a19136d427fcf4a8554ca54103528e31d68c6f|2026-03-11T15:19:52-03:00|2026-03-11T15:19:52-03:00|Merge branch 'portalRH_[DEV_02]' of [URL] into portalRH_[DEV_02]
+6ac4ae16624292d76c2d3d74714cf3455d375ebc|2026-03-11T14:57:05-03:00|2026-03-11T15:16:29-03:00|Implementação do Tempo de Serviço
+fd9b6bf43d6827175040537494971411a64f042c|2026-03-11T14:57:05-03:00|2026-03-11T14:57:05-03:00|Implementação do Tempo de Serviço
+be326a44d38264120377459172a9dcb4d4109164|2026-03-11T17:22:57Z|2026-03-11T17:22:57Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+22304bbed9e743b3781e5818aec8c6fd3b46c151|2026-03-11T13:57:01-03:00|2026-03-11T13:57:01-03:00|Implementação final da Consulta de Dados Funcionais, incluindo a exibição de Habilitação Profissional e Ocupação, além de ajustes na exibição de Afastamento. Adição das entidades Habilitação e Ocupação no modelo de dados e inclusão dessas entidades nas consultas do serviço de empregado.
+cdf1b9e6fffb6195226095f0fa274d45a1302c09|2026-03-09T07:01:14Z|2026-03-09T07:01:14Z|Merge branch 'renovate/non-major' into 'main'
+1ee0bc52fe306eda2dafb7492484264618e9aec4|2026-03-09T04:24:00Z|2026-03-09T04:24:00Z|renovate(deps): Update non-major dependencies
+2f24771caae1b9c54df33aa5109ece8c5205d0a4|2026-03-06T16:38:45-03:00|2026-03-06T16:38:45-03:00|Update Consulta component layout
+3b452578111a51aa5656e7abd6aab0a90d2f80e8|2026-03-04T16:41:27-03:00|2026-03-04T16:41:27-03:00|Refactor Consulta component to improve code organization and readability.
+2385992d0ceba9c0253a8d548c1e6371b7dba8cb|2026-03-04T15:29:43-03:00|2026-03-04T15:29:43-03:00|Implantação do módulo de Dados Funcionais, incluindo a criação da página de consulta, implementação do serviço para obtenção dos dados e ajustes no contexto de dados e serviços relacionados.
+d34d8f17567d3c4404b4de8ca44130ce742e4d3d|2026-02-27T12:22:43Z|2026-02-27T12:22:43Z|Merge branch 'Ajustes_Refirect_HTTPS' into 'main'
+44fa34becb8ea8bb5b48ecd838f1db7566cff76e|2026-02-27T12:20:10Z|2026-02-27T12:20:10Z|Configurações para suporte a HTTPS em ambientes com proxy reverso
+66ee79d7e85f9c0fe8caa3a5ea8835731971d343|2026-02-25T18:50:46Z|2026-02-25T18:50:46Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+f63f96cc09f1e553baddb1c9608788b0d3e7a537|2026-02-25T15:46:23-03:00|2026-02-25T15:46:23-03:00|Atualiza referências de pacotes e componentes.
+3937923e13a0a6afd9e2e8368ec07da305100a85|2026-02-23T19:36:01Z|2026-02-23T19:36:01Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+7ac6851bc28ae2b6f4dc588be1dff340f5809390|2026-02-23T16:26:41-03:00|2026-02-23T16:26:41-03:00|Atualiza títulos e breadcrumbs nas páginas de consulta de licenças e férias para refletir corretamente o conteúdo, além de reorganizar itens do menu de navegação.
+e911e9f607001635fb4131eebe4440b3d53c5435|2026-02-23T13:14:08Z|2026-02-23T13:14:08Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+6c25e7f6e1a05c25bf12ecf882192d025abef175|2026-02-23T10:12:48-03:00|2026-02-23T10:12:48-03:00|Merge branch 'portalrh_[DEV_01]' of [URL] into portalrh_[DEV_01]
+561eb9c0cdd71bf5e73f19d62bcfb28f9f9361f6|2026-02-20T15:52:28-03:00|2026-02-23T10:09:52-03:00|Alteração do título da página e do breadcrumb para o relatório de histórico de sublotação, além de adicionar um StateHasChanged() após fechar a máscara de carregamento para garantir que a interface seja atualizada corretamente.
+b99cfa7a194df714ca76e7fce626af020814f9a8|2026-02-11T17:14:10-03:00|2026-02-23T10:08:37-03:00|Ajustes visuais no menu lateral, para que os itens fiquem colapsados por padrão.
+eb57b9709ed7e6225bc6ca8453768b765b3595f8|2026-02-11T08:45:36-03:00|2026-02-23T10:08:37-03:00|Ajustes tela Consulta
+de60245bc227faaa8152fc9d1f9d2f60ccfd8a40|2026-02-09T09:43:10-03:00|2026-02-23T10:03:32-03:00|Paginacao ok
+0aaa2b5e8c4ddcab5a18930bf4fc864b14ff4ac4|2026-02-06T17:10:00-03:00|2026-02-23T10:03:31-03:00|Ajustes no componente de consulta de dados cadastrais e outros ajustes gerais
+e1db3da2be5e9fe1266802369cb9815ec50c7852|2026-02-04T17:14:32-03:00|2026-02-23T09:53:14-03:00|Ajustes [DEV_04]
+89856abd58d7d24836934778f78b8a9ed9ca9044|2026-02-23T07:01:14Z|2026-02-23T07:01:14Z|Merge branch 'renovate/non-major' into 'main'
+d9e6c8f8d32677e5e3dccddb0151a25e346a8f26|2026-02-23T04:23:39Z|2026-02-23T04:23:39Z|renovate(deps): Update non-major dependencies
+678916eef5b104fa483c10306d762dfcfd42f8b6|2026-02-20T15:56:38-03:00|2026-02-20T15:56:38-03:00|Remove duplicate PackageReference entries for BootstrapBlazor and Matomo.Blazor in Boilerplate4Dev.csproj
+bcb86987e1928aa14b5544584b9f74bb32b681ec|2026-02-20T15:52:28-03:00|2026-02-20T15:52:28-03:00|Alteração do título da página e do breadcrumb para o relatório de histórico de sublotação, além de adicionar um StateHasChanged() após fechar a máscara de carregamento para garantir que a interface seja atualizada corretamente.
+99f4818f410fcf245a535a1e17561cc4d8e87e76|2026-02-19T14:50:07-03:00|2026-02-19T14:50:07-03:00|ok
+80ce4f2986ed7f74f4afe5f20d15b5e9c7bea37b|2026-02-16T07:03:56Z|2026-02-16T07:03:56Z|Merge branch 'renovate/non-major' into 'main'
+de427c88c4f926fd1fbdfee025239c8467bbfd9b|2026-02-16T04:23:57Z|2026-02-16T04:23:57Z|renovate(deps): Update non-major dependencies
+285096fbe9f58e75a515380d0bdb7a862d15aba0|2026-02-11T17:14:10-03:00|2026-02-11T17:14:10-03:00|Ajustes visuais no menu lateral, para que os itens fiquem colapsados por padrão.
+e0be5570edca6fe42d31c6e9890fbc2b8fa1f1a4|2026-02-11T08:45:36-03:00|2026-02-11T08:45:36-03:00|Ajustes tela Consulta
+8d7d08924d7a9dcfaa25e4f190888e8ff6275e3c|2026-02-09T09:43:10-03:00|2026-02-09T09:43:10-03:00|Paginacao ok
+d57307458f0464419980cd23f9cab998ef96ec6c|2026-02-09T07:02:18Z|2026-02-09T07:02:18Z|Merge branch 'renovate/non-major' into 'main'
+34b1cb6bf8512cf44f8cc6dc2bde2ee666166e40|2026-02-09T04:25:03Z|2026-02-09T04:25:03Z|renovate(deps): Update non-major dependencies
+e7c07b3252d3d66adfe0edb8f765cd6cdc95d825|2026-02-06T17:10:00-03:00|2026-02-06T17:10:00-03:00|Ajustes no componente de consulta de dados cadastrais e outros ajustes gerais
+04a73d672442d6a0b81715a41c009a466049b3b1|2026-02-04T17:14:32-03:00|2026-02-04T17:14:32-03:00|Ajustes [DEV_04]
+0ec3f0d3b99989c532ac9cffa59315b27c0cfea1|2026-02-04T14:17:46Z|2026-02-04T14:17:46Z|Merge branch 'portalrh-[DEV_04]' into 'main'
+273069acd1a7956abd7b5bc96570e1ff97fd2113|2026-02-04T11:15:18-03:00|2026-02-04T11:15:18-03:00|Informações página principal
+e23060722e4d8e6c7e0c45e984ddca670c7c2261|2026-02-04T11:59:27Z|2026-02-04T11:59:27Z|Merge branch 'portalrh_[DEV_01]' into 'main'
+a92c86dca58b70032747f4167176fb9c757c34ce|2026-02-03T17:07:08-03:00|2026-02-03T17:07:08-03:00|Ajustes nas telas de consulta
+f53fc88ed05b10f9827d19bc351794636ed1f26b|2026-02-02T16:08:16-03:00|2026-02-02T16:08:16-03:00|Adequação do arquivo Doccker para .Net 10
+73e561a766c88ccee18308897148c64a96d03e57|2026-02-02T15:24:36-03:00|2026-02-02T15:24:36-03:00|Atualização da solução para o .Net 10 + Implementação de recurso de autenticação de usuário externo Fábrica
+d8a93d016528eef9eb33f099a20d937eb127ddbf|2026-02-02T07:04:11Z|2026-02-02T07:04:11Z|Merge branch 'renovate/non-major' into 'main'
+e2c896f99aa3dc5933ceb69650e05d9c36d97ba9|2026-02-02T04:24:09Z|2026-02-02T04:24:09Z|renovate(deps): Update non-major dependencies
+4031f1995379b5115f0c49203a30fd46b2ee4860|2026-01-30T13:51:15Z|2026-01-30T13:51:15Z|Merge branch 'portalrh-[DEV_01]' into 'main'
+474f1002a0fcf0f702704ceed8a6343edef6602b|2026-01-30T10:47:41-03:00|2026-01-30T10:47:41-03:00|fix: Remove unnecessary commented-out connection string from appsettings.json
+0e4b3c34c948c4ccd23687ef98491d77bf3596a6|2026-01-29T15:27:10-03:00|2026-01-29T15:27:10-03:00|Ok
+f9a19a9b5f79cc771b5e0bf6fec01bba359794dd|2026-01-29T14:28:01Z|2026-01-29T14:28:01Z|Merge branch 'portalrh_[DEV_02]' into 'main'
+9b2dc475e98b96c5b45e271550fdc5d04aea790d|2026-01-29T11:18:43-03:00|2026-01-29T11:18:43-03:00|Merge branch 'portalrh_[DEV_02]' of [URL] into portalrh_[DEV_02]
+211fdb83d3941c110361d8630a1547b95533d043|2026-01-27T10:14:03-03:00|2026-01-29T11:12:14-03:00|feat: Add filters and models for absence, vacation, and sub-allocation reports
+888bca1d52b5b2b854434791bb27a8e48ac61560|2026-01-28T14:36:11Z|2026-01-28T14:36:11Z|Merge branch 'portalrh-[DEV_01]' into 'main'
+eb0c822372a713535b3043b3b65d0162f979a784|2026-01-28T11:12:51-03:00|2026-01-28T11:12:51-03:00|Update menu items in MenuService to include new options and adjust URLs
+b03ea36df656aba4cd07f64c8139b1604c3301ae|2026-01-27T16:38:17-03:00|2026-01-27T16:38:17-03:00|Add new menu item for "Função Gratificada" and update launch settings for HTTPS
+26e163c02e763d1d30cb3037de10adf1dd20fb58|2026-01-27T14:50:29-03:00|2026-01-27T14:50:29-03:00|Remove unused DbSet properties and redundant menu item insertion in ApplicationDbContext and MenuService
+22eed362ed232414692a372acd73eb72d6d6a72f|2026-01-27T14:31:08Z|2026-01-27T14:31:08Z|Merge branch 'portalrh-[DEV_01]' into 'main'
+cb10f8b7beb2e3c9153efd55bb4dafb2584563ac|2026-01-27T11:29:17-03:00|2026-01-27T11:29:17-03:00|Ajuiste appsettings.json
+5099e88f86c05a3fded40920b781a828a663b3c1|2026-01-27T11:26:30-03:00|2026-01-27T11:26:30-03:00|Merge branch 'portalrh-[DEV_01]' of [URL] into portalrh-[DEV_01]
+d846a356e5e9bb5a2e31716651377dab7010151a|2026-01-27T10:22:49-03:00|2026-01-27T11:21:15-03:00|Retirada certidao tempo servico
+849edf38e7ae9f4588dea7498ee7fb9815d1501d|2026-01-27T10:22:34-03:00|2026-01-27T11:21:14-03:00|Retira da pagina consulta certidao tempo
+714056303489f7c06b1ea4abf2c10a26eb6e7744|2025-11-12T15:05:23-03:00|2026-01-27T11:21:14-03:00|Certidao Tempo Serviço - Etapa 1
+dfa3b750cd504df8661fad56b1be22b9fba52fad|2025-11-05T15:43:16-03:00|2026-01-27T11:21:14-03:00|Ajustes complementares - DC - AT - FG
+2ce2673aae93a3420391af8d4f0e3bce535c097d|2025-11-04T16:24:01-03:00|2026-01-27T11:18:44-03:00|Historico função gratificada dos empregados-final
+b78a3f33b635671bb39cff04f3d5502aaf508bdb|2025-10-31T16:35:39-03:00|2026-01-27T11:18:44-03:00|FuncaoGratificada: Implementação da funcionalidade de consulta de função gratificada dos empregados.
+d86a672f1ce7d0aa8b1b2655cd907e6d86b42dd2|2025-10-23T19:20:18-03:00|2026-01-27T11:18:44-03:00|Afastamento Temporario - Final
+30fead9fab3278defa8f9f177436413188199564|2025-10-22T17:04:39-03:00|2026-01-27T11:18:44-03:00|Afastatemporario 3º fase
+bf4ad7d344d7405363fa3fc18951b48e01fb7047|2025-10-19T10:08:38-03:00|2026-01-27T11:18:43-03:00|Afastatemporario - 2º fase
+c7bb9722e146f713e18fc0e665f254505add5203|2025-10-15T16:19:12-03:00|2026-01-27T11:18:43-03:00|Afastatemporario - 1º fase
+83165b54cc057548b9afe1297e4ea90bf55f487d|2025-09-24T15:31:01-03:00|2026-01-27T11:18:43-03:00|Paginação e Eventos Consulta - Ok
+6b9de607b549b9855608a49e78b73b2b52dc7e25|2025-09-24T11:30:13-03:00|2026-01-27T11:18:43-03:00|Paginação - Etapa 2
+8ff06b4e1d409460abd8b3c2a32bac07fc4ef05c|2025-09-19T20:03:47-03:00|2026-01-27T11:18:43-03:00|Paginação - etapa 1
+84c0947b115a91ffdfa64b622e6b618148f72ba1|2025-09-17T16:22:21-03:00|2026-01-27T11:18:43-03:00|Pesquisa Nome Empregado - Etapa 1
+f66023b146eb1b2318aadaa3c7553c691effe71b|2025-09-17T16:19:17-03:00|2026-01-27T11:18:42-03:00|Pesquisa por nome do empregado - Etapa 1
+1fc0f51ae95910d5ceb3da7cf90724a8e7196ca1|2025-09-12T16:51:51-03:00|2026-01-27T11:18:42-03:00|Tela Apresentação versão 3
+076ffe1f82b1674585af0006d4dabba75b9f7a36|2025-09-10T16:55:23-03:00|2026-01-27T11:18:42-03:00|Consulta.razor: Tela Apresentação versão 2
+5b780905dc07f706f9f89d0587a953d0091cebdd|2025-09-07T18:36:41-03:00|2026-01-27T11:17:50-03:00|Consulta.razor: Tela Apresentação 1 versão
+102e0c7d46d9afc7e3a279e38d599408519de61a|2025-09-04T12:10:34-03:00|2026-01-27T11:17:50-03:00|Ajuste DadosCadastraisService para retornar empregado corretamente
+c46331071e4689947238f887dc77837424ab1f7c|2025-09-04T11:58:28-03:00|2026-01-27T11:17:50-03:00|Ajuste pontual casa
+9c789f641f479ef2c88ee63cecd20c04ac1f1992|2025-09-03T17:11:30-03:00|2026-01-27T11:17:49-03:00|Alteração no EmpregadoSIRH.cs
+7063bcb21d2b0b2116f182f110ff9288feacf1cb|2025-09-03T14:42:58-03:00|2026-01-27T11:17:49-03:00|Primeira Fase Dados Cadastrais
+e6369f9cb8094d90fddf298703a07ec7eba21668|2026-01-27T13:46:27Z|2026-01-27T13:46:27Z|Merge branch 'portalrh-[DEV_04]' into 'main'
+1ee7c059a2586a0aee0cb237a7ba084ae4bef49e|2026-01-27T10:45:19-03:00|2026-01-27T10:45:19-03:00|Merge branch 'portalrh-[DEV_04]' of [URL] into portalrh-[DEV_04]
+d41eda2f1329e55adefabc2cd69b96150db28b7b|2026-01-27T10:18:13-03:00|2026-01-27T10:43:17-03:00|Consulta cadastro
+e6e878b5d2a44199e7ad56a03d604bc8bdac9aaa|2026-01-27T10:22:49-03:00|2026-01-27T10:22:49-03:00|Retirada certidao tempo servico
+17c1eac90ff520e07264a2734fe522cfab37d5bf|2026-01-27T10:22:34-03:00|2026-01-27T10:22:34-03:00|Retira da pagina consulta certidao tempo
+a2317502f45fdddf3a2199f92ecef216fb7277b8|2026-01-27T10:18:13-03:00|2026-01-27T10:18:13-03:00|Consulta cadastro
+c194648cc30fcc51017b5b6424df07ebb13f75d9|2026-01-27T10:14:03-03:00|2026-01-27T10:14:03-03:00|feat: Add filters and models for absence, vacation, and sub-allocation reports
+48ffd442755c623dc050ca8798ca397e61abec8e|2026-01-19T07:04:07Z|2026-01-19T07:04:07Z|Merge branch 'renovate/non-major' into 'main'
+5f5b6c344de9c9317777a2c7fe456ee0705e6208|2026-01-19T04:24:04Z|2026-01-19T04:24:04Z|renovate(deps): Update non-major dependencies
+12c541bd3112c94113c35cdcb2f8d9e36fe9e01d|2025-12-15T07:02:28Z|2025-12-15T07:02:28Z|Merge branch 'renovate/non-major' into 'main'
+f8ec02278d33b14711a8409584cf3d4a265c0d24|2025-12-15T04:24:47Z|2025-12-15T04:24:47Z|renovate(deps): Update dependency Microsoft.VisualStudio.Web.CodeGeneration.Design to 9.0.11
+bcdd7573c7d9a1e60fba9f5bc94fdd96dd57dde3|2025-11-24T07:01:10Z|2025-11-24T07:01:10Z|Merge branch 'renovate/non-major' into 'main'
+4c659291a2a619a7fdb79af26f5be21002189631|2025-11-24T04:24:06Z|2025-11-24T04:24:06Z|renovate(deps): Update dependency Google.Apis.PeopleService.v1 to 1.72.0.3973
+a975f6c1c1c04d3d1b9710413ba36497a442c08c|2025-11-17T07:03:57Z|2025-11-17T07:03:57Z|Merge branch 'renovate/non-major' into 'main'
+131e46d05a9d47615d0de2e0c2e30bee877d16ca|2025-11-17T04:24:57Z|2025-11-17T04:24:57Z|renovate(deps): Update non-major dependencies to 9.0.11
+648cecc05d1ef2b451f67e1c20da45a4555766ed|2025-11-12T15:05:23-03:00|2025-11-12T15:05:23-03:00|Certidao Tempo Serviço - Etapa 1
+bf0fa1e10f155c2caf1736ca1a18ec2ed5b76411|2025-11-10T07:02:43Z|2025-11-10T07:02:43Z|Merge branch 'renovate/non-major' into 'main'
+cd3537e089231fb01b71c7057677c85f3f873e8c|2025-11-10T04:23:43Z|2025-11-10T04:23:43Z|renovate(deps): Update dependency BootstrapBlazor to 9.12.1
+806fe5a2827e2641e973566d846584c15ac50914|2025-11-05T15:43:16-03:00|2025-11-05T15:43:16-03:00|Ajustes complementares - DC - AT - FG
+91a4cbf4e825ea1ddb3b1faf7915a73994b53d1c|2025-11-04T16:24:01-03:00|2025-11-04T16:24:01-03:00|Historico função gratificada dos empregados-final
+1fec0d6582a6e39b294ace29df1a5abfeec425df|2025-11-03T07:03:20Z|2025-11-03T07:03:20Z|Merge branch 'renovate/non-major' into 'main'
+c8ceebe642ee960345ea7462455a563eafa7887b|2025-11-03T04:23:43Z|2025-11-03T04:23:43Z|renovate(deps): Update non-major dependencies
+2e051444a9606207a2a6d453f8da96403b37cc96|2025-10-31T16:35:39-03:00|2025-10-31T16:35:39-03:00|FuncaoGratificada: Implementação da funcionalidade de consulta de função gratificada dos empregados.
+1ab71e1bab2e63a3a1aac15d4a4fb788fc108697|2025-10-30T18:53:41Z|2025-10-30T18:53:41Z|Merge branch 'renovate/non-major' into 'main'
+92062158937a64bab4b735636534f4be1b781a4c|2025-10-30T13:43:57Z|2025-10-30T13:43:57Z|renovate(deps): Update non-major dependencies
+9dcf05817d4b2de9305ba3cf7341fca5d0e7397f|2025-10-30T13:41:36Z|2025-10-30T13:41:36Z|Merge branch 'Renovate_Add' into 'main'
+dfb17f82eb2eff8bef04619e9a4956bde69ea1ce|2025-10-30T13:40:04Z|2025-10-30T13:40:04Z|Inclusão do recurso do Renovate
+bbbb7ec7c62ddf7067ff0592a3b115322abbd481|2025-10-23T19:20:18-03:00|2025-10-23T19:20:18-03:00|Afastamento Temporario - Final
+e50dc308ea926407a90936f67a349d1d88721130|2025-10-22T17:04:39-03:00|2025-10-22T17:04:39-03:00|Afastatemporario 3º fase
+17ef5f54387d65445b44da738259fadb59af071e|2025-10-19T10:08:38-03:00|2025-10-19T10:08:38-03:00|Afastatemporario - 2º fase
+8c972424416fb60be8c180a27a48837279b6d9d0|2025-10-15T16:19:12-03:00|2025-10-15T16:19:12-03:00|Afastatemporario - 1º fase
+0c6971c335704f4f2229a43442a8b625441a8fb2|2025-09-24T15:31:01-03:00|2025-09-24T15:31:01-03:00|Paginação e Eventos Consulta - Ok
+f620ae79c270bb8eb70635274eed7dabed7a73a4|2025-09-24T11:30:13-03:00|2025-09-24T11:30:13-03:00|Paginação - Etapa 2
+63dc17e167cad44faef19dfd8d76629a35ba752c|2025-09-19T20:03:47-03:00|2025-09-19T20:03:47-03:00|Paginação - etapa 1
+60d008b9a638423bc5bb723114d530306853b793|2025-09-17T16:22:21-03:00|2025-09-17T16:22:21-03:00|Pesquisa Nome Empregado - Etapa 1
+f34dd81ceefaa3fa21e262c9f87a671b55c274e6|2025-09-17T16:19:17-03:00|2025-09-17T16:19:17-03:00|Pesquisa por nome do empregado - Etapa 1
+1eb23f3905cc2682e378321b33e9084b47dcf50e|2025-09-12T16:51:51-03:00|2025-09-12T16:51:51-03:00|Tela Apresentação versão 3
+2be62d37fcad25340054b69724be894130f11a15|2025-09-10T16:55:23-03:00|2025-09-10T16:55:23-03:00|Consulta.razor: Tela Apresentação versão 2
+f3fddf7c8e0266ac8c30bf80aeea5e83536931b7|2025-09-07T18:36:41-03:00|2025-09-07T18:36:41-03:00|Consulta.razor: Tela Apresentação 1 versão
+67f1192a18b10c23609afbd1ee66ced675652f69|2025-09-04T12:10:34-03:00|2025-09-04T12:10:34-03:00|Ajuste DadosCadastraisService para retornar empregado corretamente
+972d1d79f711aa2160ff06d63e33b1b6b2c16879|2025-09-04T11:58:28-03:00|2025-09-04T11:58:28-03:00|Ajuste pontual casa
+bdeddecf52446e7e9af5783183c85ba6aae5a3fc|2025-09-03T17:11:30-03:00|2025-09-03T17:11:30-03:00|Alteração no EmpregadoSIRH.cs
+035fada7bae1938ca532d481eeec9e3cd4795ab2|2025-09-03T19:23:51Z|2025-09-03T19:23:51Z|Merge branch 'Ajustes_CI_Sonar' into 'main'
+c7f7ffbd195634a646ce65e7d40668885097e390|2025-09-03T19:23:10Z|2025-09-03T19:23:10Z|Ajustes de CI do Sonar
+bca8ff79a05a9e9f40d5ff147bfeaccb202ed00b|2025-09-03T18:31:42Z|2025-09-03T18:31:42Z|Merge branch 'alpha' into 'main'
+2b03e2e5b07d2220a04246b91b87ef325ad57efd|2025-09-03T18:17:40Z|2025-09-03T18:17:40Z|Merge branch 'teste-delete-ok' into 'alpha'
+aec023659144a02b4c715b231514d7f6c4e31aec|2025-09-03T15:11:34-03:00|2025-09-03T15:11:34-03:00|retirada do OK na home
+b21e03a469e2c074ee30e7386b205bc5a19c9ce5|2025-09-03T17:44:44Z|2025-09-03T17:44:44Z|Merge branch 'main' into 'alpha'
+81d28e952364c559d20b8a7185cbc6c5151b551c|2025-09-03T17:43:20Z|2025-09-03T17:43:20Z|Merge branch 'Ajuste_CI_Sonar' into 'main'
+9787221d7b9fbf8ae6aa82794bddfc318bf5d455|2025-09-03T14:42:58-03:00|2025-09-03T14:42:58-03:00|Primeira Fase Dados Cadastrais
+81ce9ad905ebf2324a577fd1951c3d567b9fd87c|2025-09-03T17:42:28Z|2025-09-03T17:42:28Z|Teste de ajuste com publicação
+0be974989dbba6be834aca7914b4c2e69cbde906|2025-09-03T17:28:35Z|2025-09-03T17:28:35Z|Merge branch 'main' into 'alpha'
+3d2507131ec3f4d3f7228fc4b4479a77c53f64bf|2025-09-03T17:27:28Z|2025-09-03T17:27:28Z|Merge branch 'Ajuste_CI_Sonar' into 'main'
+db8931a2b69ddd85c2ff46ede812e8db221e8630|2025-09-03T17:25:09Z|2025-09-03T17:25:09Z|Ajuste de CI para o Sonar
+3e73a7aef46db2d8cf731ba68bf2ac70d1653085|2025-09-03T14:06:29Z|2025-09-03T14:06:29Z|Merge branch 'alpha' into 'main'
+5e7f8991f5a0dd0a6e887b9f4b8a0c3abad558fe|2025-09-03T13:55:33Z|2025-09-03T13:55:33Z|Merge branch 'main' into 'alpha'
+1e5077c24a38c581f601d31b27cd3adff7e043b7|2025-09-03T13:43:55Z|2025-09-03T13:43:55Z|Merge branch 'alpha' into 'main'
+fbbf47a9cf710689efa2c771e2172b43b63c7ee5|2025-09-03T13:34:25Z|2025-09-03T13:34:25Z|Merge branch 'main' into 'alpha'
+7305d3741115ee07c45f016128f4d92d2159d381|2025-09-03T10:29:50-03:00|2025-09-03T10:29:50-03:00|idem
+573c5d203edf66e82f0c04a005f0b3c0220e1cf3|2025-09-03T10:27:20-03:00|2025-09-03T10:27:20-03:00|limpar cache do contexto do banco na execução do SQL

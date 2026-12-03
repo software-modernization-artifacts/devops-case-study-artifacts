@@ -16,8 +16,7 @@ legados, permitindo comparar o cenário legado com o cenário modernizado.
 taxonomy/
 ├── README.md
 ├── classification/
-│   ├── devops_classification.xlsx
-│   └── devops_classification.xlt
+│   └── devops_classification.xlsx
 ├── instantiation/
 │   ├── legacy/
 │   │   ├── taxonomy_instantiation_legacy.pdf
@@ -26,7 +25,8 @@ taxonomy/
 │       ├── taxonomy_instantiation_modernization.pdf
 │       └── taxonomy_instantiation_modernization.png
 └── evolution-cycle/
-    └── README.md
+    ├── README.md
+    └── devops-maturity-evolution-cycle.svg
 ```
 
 ## Classificação da taxonomia
@@ -34,19 +34,15 @@ taxonomy/
 O diretório [classification/](classification/) contém a instanciação
 da taxonomia DevOps utilizada na análise do estudo de caso.
 
-Os arquivos `devops_classification.xlsx` e `devops_classification.xlt`
-disponibilizam o mesmo conteúdo em dois formatos de arquivo, com o
-objetivo de facilitar sua abertura e reutilização em diferentes
-configurações de software.
+O arquivo [devops_classification.xlsx](classification/devops_classification.xlsx)
+contém a matriz de classificação utilizada na comparação dos cenários
+de legado e modernização, organizada segundo as perspectivas Team,
+Management e Technology.
 
-Eles não representam versões, etapas ou classificações diferentes.
-
-Embora o formato `.xlt` seja tecnicamente um formato de modelo do
-Microsoft Excel, neste repositório ele é disponibilizado como uma
-representação alternativa do mesmo conteúdo presente no arquivo `.xlsx`.
-
-A classificação registra as práticas avaliadas e as justificativas
-associadas às evidências observadas no estudo.
+A planilha registra os elementos da taxonomia, os valores possíveis
+para sua classificação e as justificativas associadas às evidências
+observadas no estudo. Sua estrutura permite a consulta e a reutilização
+do instrumento em outros estudos.
 
 As justificativas recebem identificadores `LM_XX` e `M_XX`,
 correspondentes, respectivamente, aos cenários de legado e

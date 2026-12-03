@@ -63,6 +63,13 @@ As representações são disponibilizadas nos formatos PDF e PNG para
 facilitar tanto a inspeção detalhada quanto a visualização direta no
 repositório.
 
+As representações preservam as classes e os relacionamentos do
+modelo conceitual da taxonomia. A presença de um elemento no diagrama
+não implica, necessariamente, que a prática ou estrutura correspondente
+tenha sido identificada no cenário analisado. Essa interpretação deve
+considerar os valores atribuídos durante a instanciação e as respectivas
+justificativas registradas na matriz de classificação.
+
 ### Cenário legado
 
 O diretório [instantiation/legacy/](instantiation/legacy/) contém:
@@ -72,6 +79,22 @@ O diretório [instantiation/legacy/](instantiation/legacy/) contém:
 
 Esses arquivos apresentam a instanciação da taxonomia para o cenário
 anterior às ações de modernização analisadas no estudo.
+
+A representação do cenário legado foi revisada quanto à nomenclatura
+dos elementos, à notação UML e à correspondência com os valores
+registrados na matriz de classificação.
+
+Foram acrescentadas notas explicativas para contextualizar a estrutura
+organizacional da TI, as atividades realizadas e as tecnologias utilizadas
+no cenário legado. A representação também caracteriza a arquitetura
+heterogênea dos sistemas contemplados no estudo.
+
+Essas informações complementam a instanciação da taxonomia sem
+modificar seus elementos conceituais ou os critérios utilizados na
+classificação das práticas DevOps.
+
+O arquivo PDF é recomendado para a inspeção detalhada do diagrama,
+enquanto o arquivo PNG permite sua visualização direta no repositório.
 
 ### Cenário modernizado
 
@@ -184,6 +207,12 @@ repositório público.
 
 A instanciação representa as práticas identificadas a partir das
 evidências disponíveis no período analisado.
+
+A verificação da correspondência entre a matriz de classificação e
+o diagrama do cenário legado constitui uma análise de consistência
+interna dos artefatos. Essa verificação não substitui a validação
+independente das classificações, considerada uma oportunidade de
+continuidade da pesquisa.
 
 Os resultados devem ser interpretados dentro do contexto e do recorte
 temporal do estudo de caso.
